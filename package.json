@@ -23,17 +23,17 @@
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@total-typescript/ts-reset": "0.6.1",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "@typescript-eslint/parser": "8.74.0",
     "@vercel/ncc": "0.45.0",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
     "eslint-import-resolver-typescript": "4.4.5",
     "eslint-plugin-import": "2.32.0",
-    "globals": "17.14.0",
-    "prettier": "3.10.1",
+    "globals": "17.15.0",
+    "prettier": "3.10.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.73.0",
+    "typescript-eslint": "8.74.0",
     "vitest": "4.1.12",
     "zx": "8.8.5"
   },
@@ -41,6 +41,6 @@
     "@actions/core": "1.11.1",
     "@actions/github": "6.0.1",
     "@ysk8hori/typescript-graph": "0.26.5",
-    "remeda": "2.62.2"
+    "remeda": "2.62.4"
   }
 }
